@@ -1,0 +1,13 @@
+Command: ninja all
+fatal: bad config line 2 in file C:/ESP/v5.5.3/esp-idf/.git/modules/components/bootloader/subproject/components/micro-ecc/micro-ecc/config
+CMake Error at C:/ESP/v5.5.3/esp-idf/tools/cmake/build.cmake:330 (message):
+  Failed to resolve component 'esp_clk' required by component 'main': unknown
+  name.
+Call Stack (most recent call first):
+  C:/ESP/v5.5.3/esp-idf/tools/cmake/build.cmake:373 (__build_resolve_and_add_req)
+  C:/ESP/v5.5.3/esp-idf/tools/cmake/build.cmake:687 (__build_expand_requirements)
+  C:/ESP/v5.5.3/esp-idf/tools/cmake/project.cmake:741 (idf_build_process)
+  CMakeLists.txt:10 (project)
+
+
+ninja: error: rebuilding 'build.ninja': subcommand failed

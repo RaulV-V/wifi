@@ -1,0 +1,135 @@
+Command: C:\Espressif\tools\python\v5.5.3\venv\Scripts\python.exe C:\esp\v5.5.3\esp-idf\tools/idf_monitor.py -p COM9 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Coding\research\wifitest\build\wifitest.elf C:\Coding\research\wifitest\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.3\venv\Scripts\python.exe' 'C:\esp\v5.5.3\esp-idf\tools\idf.py'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x400490d5
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2ef0
+entry 0x403c8924
+[0;32mI (24) boot: ESP-IDF -128-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Feb 26 2026 16:46:43[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v1.4[0m
+[0;32mI (32) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (36) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (48) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (70) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (76) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c090020 size=1c26ch (115308) map[0m
+[0;32mI (107) esp_image: segment 1: paddr=0002c294 vaddr=3fc9a500 size=03d84h ( 15748) load[0m
+[0;32mI (111) esp_image: segment 2: paddr=00030020 vaddr=42000020 size=8d7d0h (579536) map[0m
+[0;32mI (213) esp_image: segment 3: paddr=000bd7f8 vaddr=3fc9e284 size=01078h (  4216) load[0m
+[0;32mI (215) esp_image: segment 4: paddr=000be878 vaddr=40374000 size=16448h ( 91208) load[0m
+[0;32mI (237) esp_image: segment 5: paddr=000d4cc8 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (246) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (246) boot: Disabling RNG early entropy source...[0m
+[0;32mI (256) cpu_start: Multicore app[0m
+[0;32mI (265) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (266) cpu_start: Pro cpu start user code[0m
+[0;32mI (266) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (268) app_init: Application information:[0m
+[0;32mI (271) app_init: Project name:     wifitest[0m
+[0;32mI (275) app_init: App version:      1[0m
+[0;32mI (279) app_init: Compile time:     Feb 26 2026 16:46:05[0m
+[0;32mI (284) app_init: ELF file SHA256:  96d9d7e3f...[0m
+[0;32mI (288) app_init: ESP-IDF:          -128-NOTFOUND[0m
+[0;32mI (293) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (296) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (300) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (304) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (311) heap_init: At 3FCA2FE8 len 00046728 (281 KiB): RAM[0m
+[0;32mI (316) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (321) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (326) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (332) spi_flash: detected chip: generic[0m
+[0;32mI (335) spi_flash: flash io: dio[0m
+[0;33mW (338) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (350) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (357) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (364) main_task: Started on CPU0[0m
+[0;32mI (374) main_task: Calling app_main()[0m
+[0;32mI (374) main: Starting local IMU feed test[0m
+[0;32mI (404) pp: pp rom version: e7ae62f[0m
+[0;32mI (404) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (414) wifi:wifi driver task: 3fca7d98, prio:23, stack:6656, core=0[0m
+[0;32mI (424) wifi:wifi firmware version: 4df78f2[0m
+[0;32mI (424) wifi:wifi certification version: v7.0[0m
+[0;32mI (424) wifi:config NVS flash: enabled[0m
+[0;32mI (424) wifi:config nano formatting: disabled[0m
+[0;32mI (424) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (434) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (434) wifi:Init management short buffer num: 32[0m
+[0;32mI (444) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (444) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (444) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (454) wifi:Init static rx buffer num: 10[0m
+[0;32mI (454) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (464) wifi_init: rx ba win: 6[0m
+[0;32mI (464) wifi_init: accept mbox: 6[0m
+[0;32mI (464) wifi_init: tcpip mbox: 32[0m
+[0;32mI (474) wifi_init: udp mbox: 6[0m
+[0;32mI (474) wifi_init: tcp mbox: 6[0m
+[0;32mI (474) wifi_init: tcp tx win: 5760[0m
+[0;32mI (474) wifi_init: tcp rx win: 5760[0m
+[0;32mI (484) wifi_init: tcp mss: 1440[0m
+[0;32mI (484) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (484) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (494) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10[0m
+[0;32mI (534) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (544) wifi:mode : softAP (9c:13:9e:f3:f9:c9)[0m
+[0;32mI (554) wifi:Total power save buffer number: 16[0m
+[0;32mI (554) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (554) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (554) wifi_ap: AP started: SSID=ESP32-IMU PASS=12345678[0m
+[0;32mI (554) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (564) wifi_ap: Open http://192.168.4.1[0m
+[0;32mI (574) udp_rx: Listening UDP on port 3333[0m
+[0;32mI (574) web: Web server started[0m
+[0;32mI (574) main_task: Returned from app_main()[0m
+[0;32mI (63154) wifi:new:<1,1>, old:<1,1>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (63154) wifi:station: 40:1a:58:25:d8:0c join, AID=1, bgn, 40U[0m
+[0;32mI (63354) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+[0;32mI (63524) wifi:<ba-add>idx:2 (ifx:1, 40:1a:58:25:d8:0c), tid:0, ssn:4, winSize:64[0m
+[0;32mI (130364) wifi:[ADDBA]RX DELBA, reason:39, delete tid:0, initiator:1(originator)[0m
+[0;32mI (130364) wifi:<ba-del>idx:2, tid:0[0m
+[0;32mI (130364) wifi:[ADDBA]RX DELBA, reason:39, delete tid:0, initiator:0(recipient)[0m
+[0;32mI (130374) wifi:station: 40:1a:58:25:d8:0c leave, AID = 1, reason = 1, bss_flags is 756851, bss:0x3fca5c8c[0m
+[0;32mI (130384) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (130394) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (458084) wifi:new:<1,1>, old:<1,1>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (458084) wifi:station: 40:1a:58:25:d8:0c join, AID=1, bgn, 40U[0m
+[0;32mI (458304) wifi:<ba-add>idx:2 (ifx:1, 40:1a:58:25:d8:0c), tid:0, ssn:1, winSize:64[0m
+[0;32mI (458534) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+[0;32mI (496694) wifi:[ADDBA]RX DELBA, reason:39, delete tid:0, initiator:1(originator)[0m
+[0;32mI (496694) wifi:<ba-del>idx:2, tid:0[0m
+[0;32mI (496694) wifi:[ADDBA]RX DELBA, reason:39, delete tid:0, initiator:0(recipient)[0m
+[0;32mI (496704) wifi:station: 40:1a:58:25:d8:0c leave, AID = 1, reason = 1, bss_flags is 756835, bss:0x3fca5c8c[0m
+[0;32mI (496714) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (496724) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (523624) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;32mI (523624) web: SSE client disconnected[0m
+[0;32mI (526114) wifi:new:<1,1>, old:<1,1>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (526114) wifi:station: 40:1a:58:25:d8:0c join, AID=1, bgn, 40U[0m
+[0;32mI (526314) wifi:<ba-add>idx:2 (ifx:1, 40:1a:58:25:d8:0c), tid:0, ssn:2, winSize:64[0m
+[0;32mI (526474) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+[0;33mW (528624) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (528624) httpd_uri: httpd_uri: URI '/favicon.ico' not found[0m
+[0;33mW (528624) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;32mI (646314) wifi:[ADDBA]RX DELBA, reason:39, delete tid:0, initiator:1(originator)[0m
+[0;32mI (646314) wifi:<ba-del>idx:2, tid:0[0m
+[0;32mI (646314) wifi:[ADDBA]RX DELBA, reason:39, delete tid:0, initiator:0(recipient)[0m
+[0;32mI (646324) wifi:station: 40:1a:58:25:d8:0c leave, AID = 1, reason = 1, bss_flags is 756835, bss:0x3fca5c8c[0m
+[0;32mI (646334) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (646334) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (661124) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;32mI (661124) web: SSE client disconnected[0m
+[0;33mW (666124) httpd_txrx: httpd_sock_err: error in send : 11[0m

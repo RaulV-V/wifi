@@ -1,0 +1,2 @@
+source C:/Coding/research/wifitest/build/bootloader/gdbinit/symbols
+source C:/Coding/research/wifitest/build/bootloader/gdbinit/connect
